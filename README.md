@@ -1,12 +1,15 @@
-# 🌐 IT Department Landing Page (เว็บไซต์แผนกเทคโนโลยีสารสนเทศ) `v1.0.1`
+# 🌐 IT Department Landing Page (เว็บไซต์แผนกเทคโนโลยีสารสนเทศ) `v1.1.0`
 
-เว็บไซต์ Landing Page สำหรับ **แผนกเทคโนโลยีสารสนเทศ (Information Technology Department)** ออกแบบและพัฒนาด้วย **HTML5 Semantic, Vanilla CSS3, และ JavaScript (ES6+)** ในโทนสีขาว-เขียวสว่าง ทันสมัย (Modern Emerald & Mint White Theme) สไตล์ Glassmorphism พร้อมระบบ Interactive ครบครัน และรองรับการแสดงผลทุกขนาดหน้าจอ (Fully Responsive Design)
+เว็บไซต์ Landing Page สำหรับ **แผนกเทคโนโลยีสารสนเทศ (Information Technology Department)** ออกแบบและพัฒนาด้วย **HTML5 Semantic, Vanilla CSS3, และ JavaScript (ES6+)** ในโทนสีขาว-เขียวสว่าง ทันสมัย (Modern Emerald & Mint White Theme) สไตล์ Glassmorphism และ **Cyber Dark Mode** พร้อมระบบ Interactive อัจฉริยะครบครัน และรองรับการแสดงผลทุกขนาดหน้าจอ (Fully Responsive Design)
 
 ---
 
-## ✨ คุณสมบัติเด่น (Key Features)
+## ✨ คุณสมบัติเด่น (Key Features - Version 1.1.0)
 
-- 🖥️ **Live System Status & KPI Bar**: แถบแสดงสถานะระบบแม่ข่ายสด (Live Status Indicator) พร้อมตัวเลขสถิติความพร้อมใช้งาน (Uptime 99.98%)
+- 🤖 **[NEW] IT AI Virtual Assistant (ผู้ช่วยไอทีอัตโนมัติ 24 ชม.)**: วิดเจ็ตแชตตอบคำถามปัญหาไอทียอดฮิต (ลืมรหัสผ่าน, VPN, Wi-Fi, ปริ้นเตอร์) พร้อม Quick Suggestion Chips และปุ่มส่งคำขอเปิด Ticket ทันที
+- 🌓 **[NEW] Cyber Dark Mode / Light Mode**: สลับธีมมืด-สว่าง ถนอมสายตา ล้ำสมัยสไตล์ Cyberpunk IT พร้อมระบบจำค่าความชอบผ่าน `localStorage`
+- 📊 **[NEW] Enterprise Live Health & Ping Monitor Modal**: ระบบมอนิเตอร์สถานะแม่ข่ายราย Node (ERP, Exchange, Wi-Fi Controller, VPN Gateway) แสดงค่า Latency (ms) สด, กราฟ Uptime 7 วัน และบันทึกประวัติการบำรุงรักษา
+- 🖥️ **Live System Status & KPI Bar**: แถบแสดงสถานะระบบแม่ข่ายสด (Live Status Indicator 99.98%)
 - 🛠️ **IT Services Showcase**: นำเสนอ 6 บริการหลักของแผนกไอที (Helpdesk, Network, Cybersecurity, Cloud, Development, License)
 - 🚪 **Internal Portals Quick Access**: ทางลัดเข้าสู่ระบบงานภายใน 8 ระบบ (ERP, HRMS, E-Doc, Microsoft 365, VPN ฯลฯ) พร้อมแท็บกรองหมวดหมู่
 - 🛡️ **Cybersecurity & IT Tips**: ศูนย์รวมความรู้ด้านความปลอดภัย การป้องกัน Phishing และเกจวัดระดับความปลอดภัย
@@ -21,8 +24,8 @@
 ## 🛠️ เทคโนโลยีที่ใช้ (Tech Stack)
 
 - **HTML5**: โครงสร้าง Semantic Web & SEO
-- **Vanilla CSS3**: CSS Variables, Glassmorphism, Animations, CSS Grid & Flexbox
-- **JavaScript (Vanilla ES6+)**: DOM Manipulation, State Management, Local Storage
+- **Vanilla CSS3**: CSS Variables, Glassmorphism, Cyber Dark Theme, Animations, CSS Grid & Flexbox
+- **JavaScript (Vanilla ES6+)**: AI Chatbot Engine, Theme Switcher, Live Latency Simulation, DOM Manipulation, Local Storage
 - **Google Fonts**: `Prompt` & `Inter`
 - **Icon Library**: Font Awesome 6.5.1 CDN
 - **Images**: Unsplash High Quality Tech Photos
@@ -36,12 +39,12 @@
 │   └── rules/
 │       └── thai_language.md      # กฎและข้อกำหนดภาษาไทย
 ├── css/
-│   └── style.css                 # สไตล์ชีตหลักและระบบดีไซน์
+│   └── style.css                 # สไตล์ชีตหลักและระบบดีไซน์ (Light & Dark Themes)
 ├── js/
-│   └── main.js                   # สคริปต์การทำงานและ Interactive
+│   └── main.js                   # สคริปต์การทำงาน, AI Chatbot, Health Monitor
 ├── index.html                    # หน้าเว็บหลัก
 ├── AGENTS.md                     # กฎการทำงานระดับ Workspace
-└── README.md                     # เอกสารแนะนำโครงการ
+└── README.md                     # เอกสารแนะนำโครงการ v1.1.0
 ```
 
 ---
@@ -50,17 +53,14 @@
 
 1. Clone โปรเจกต์นี้ลงในเครื่องของคุณ:
 ```bash
-git clone <YOUR-GITHUB-REPO-URL>
-cd "landing page"
+git clone https://github.com/StarlightZipX/it-department-landing-page.git
+cd it-department-landing-page
 ```
 
 2. เปิดไฟล์ `index.html` บนเบราว์เซอร์ได้ทันที หรือรันผ่าน Local Web Server:
 ```bash
 # รันด้วย Python
 python -m http.server 8080
-
-# หรือรันด้วย Node.js (npx serve)
-npx serve .
 ```
 
 3. เข้าใช้งานผ่านเบราว์เซอร์ที่ `http://localhost:8080`

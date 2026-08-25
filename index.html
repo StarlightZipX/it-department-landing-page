@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="th" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -46,9 +46,11 @@
           </div>
         </div>
         <div class="top-bar-right">
-          <div class="status-pill">
+          <!-- Status Pill คลิกเพื่อเปิด Detailed Ping Modal ได้ -->
+          <div class="status-pill" title="คลิกเพื่อดูสถานะเซิร์ฟเวอร์แบบละเอียด">
             <span class="status-dot pulse"></span>
             <span>สถานะระบบทั้งหมด: เปิดให้บริการปกติ (99.98%)</span>
+            <i class="fa-solid fa-chart-simple" style="font-size: 0.75rem; margin-left: 4px;"></i>
           </div>
         </div>
       </div>
@@ -83,6 +85,10 @@
 
           <!-- ปุ่มกระทำบน Header -->
           <div class="header-actions">
+            <!-- ปุ่มสลับ Dark/Light Mode -->
+            <button type="button" class="theme-toggle-btn" title="สลับโหมดมืด/สว่าง" aria-label="สลับโหมดมืด/สว่าง">
+              <i class="fa-solid fa-moon"></i>
+            </button>
             <button type="button" class="search-toggle-btn" title="ค้นหาด่วน (Ctrl + K)" aria-label="ค้นหาข้อมูลในเว็บไซต์">
               <i class="fa-solid fa-magnifying-glass"></i>
             </button>
@@ -111,9 +117,14 @@
             <h2 style="font-size: 1.05rem;">IT DEPARTMENT</h2>
           </div>
         </div>
-        <button type="button" class="drawer-close-btn" aria-label="ปิดเมนู">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <button type="button" class="theme-toggle-btn" title="สลับโหมดมืด/สว่าง" aria-label="สลับโหมด">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button type="button" class="drawer-close-btn" aria-label="ปิดเมนู">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
       </div>
 
       <ul class="mobile-nav-list">
@@ -151,7 +162,7 @@
         <!-- ฝั่งซ้าย: เนื้อหาและปุ่ม CTA -->
         <div class="hero-content">
           <div class="hero-badge">
-            <span class="status-pill">
+            <span class="status-pill" title="คลิกเพื่อดูมอนิเตอร์เซิร์ฟเวอร์">
               <i class="fa-solid fa-bolt" style="color: var(--primary-600);"></i>
               <span>นวัตกรรมและการบริการดิจิทัลระดับองค์กร</span>
             </span>
@@ -167,7 +178,7 @@
           </p>
 
           <!-- Search Box ด่วนใน Hero -->
-          <div class="hero-search-card">
+          <div class="hero-search-card" title="คลิกหรือกด Ctrl+K เพื่อค้นหาด่วน">
             <i class="fa-solid fa-magnifying-glass"></i>
             <input type="text" placeholder="ค้นหาบริการ, วิธีรีเซ็ตรหัสผ่าน, ระบบงาน หรือเปิดคำขอ..." readonly style="cursor: pointer;">
             <button class="btn btn-primary btn-sm" type="button">ค้นหา</button>
@@ -207,14 +218,14 @@
                 </div>
                 <strong style="font-size: 0.9rem; color: var(--text-main); margin-left: 6px;">IT Infrastructure Live Monitor</strong>
               </div>
-              <span class="status-pill" style="font-size: 0.75rem;">
-                <span class="status-dot pulse"></span> ปกติ
+              <span class="status-pill" style="font-size: 0.75rem;" title="คลิกดู Latency ละเอียด">
+                <span class="status-dot pulse"></span> ปกติ (คลิกดูสด)
               </span>
             </div>
 
             <!-- Server Status Monitor Items -->
             <div class="server-monitor-list">
-              <div class="server-item">
+              <div class="server-item" title="คลิกดูรายงาน Uptime">
                 <div class="server-item-info">
                   <div class="server-icon"><i class="fa-solid fa-server"></i></div>
                   <div>
@@ -225,7 +236,7 @@
                 <span class="server-badge"><i class="fa-solid fa-check"></i> 99.99%</span>
               </div>
 
-              <div class="server-item">
+              <div class="server-item" title="คลิกดูรายงาน Uptime">
                 <div class="server-item-info">
                   <div class="server-icon"><i class="fa-solid fa-wifi"></i></div>
                   <div>
@@ -236,7 +247,7 @@
                 <span class="server-badge"><i class="fa-solid fa-check"></i> เสถียร</span>
               </div>
 
-              <div class="server-item">
+              <div class="server-item" title="คลิกดูรายงาน Uptime">
                 <div class="server-item-info">
                   <div class="server-icon"><i class="fa-solid fa-cloud"></i></div>
                   <div>
@@ -778,7 +789,7 @@
                 <div id="trackResultCard" class="track-result-card active">
                   <div class="track-header">
                     <div>
-                      <h4 style="color: var(--primary-700); font-weight:700;">#IT-2026-7842 : เครื่องพิมพ์ชั้น 3 พิมพ์ไม่ออก (Paper Jam)</h4>
+                      <h4 style="color: var(--primary-600); font-weight:700;">#IT-2026-7842 : เครื่องพิมพ์ชั้น 3 พิมพ์ไม่ออก (Paper Jam)</h4>
                       <p style="font-size:0.8rem; color:var(--text-muted); margin:0;">ผู้แจ้ง: คุณกิตติศักดิ์ (การเงิน) | วันที่: วันนี้ 09:15 น.</p>
                     </div>
                     <span class="status-pill"><span class="status-dot pulse"></span> กำลังดำเนินการ</span>
@@ -1070,12 +1081,12 @@
         </div>
       </div>
 
-      <!-- Footer Bottom -->
+      <!-- Footer Bottom with Version 1.1.0 -->
       <div class="footer-bottom">
         <div>
           <p>&copy; 2026 แผนกเทคโนโลยีสารสนเทศ (Information Technology Department). สงวนลิขสิทธิ์ทุกประการ.</p>
           <p style="font-size: 0.8rem; color: #6ee7b7; margin-top: 4px; display: flex; align-items: center; gap: 6px;">
-            <i class="fa-solid fa-code-branch"></i> <span>เวอร์ชันระบบ: <strong>v1.0.1</strong></span>
+            <i class="fa-solid fa-code-branch"></i> <span>เวอร์ชันระบบ: <strong>v1.1.0</strong> (AI Assistant & Cyber Dark Mode Active)</span>
           </p>
         </div>
         <div class="footer-bottom-links">
@@ -1083,7 +1094,7 @@
           <a href="#security" onclick="showToast('นโยบายการรักษาความมั่นคงปลอดภัยด้านสารสนเทศ', 'success');">นโยบายความปลอดภัยไอที</a>
           <a href="#faq">คู่มือการใช้งาน</a>
           <span style="background: rgba(16, 185, 129, 0.25); color: #a7f3d0; padding: 2px 10px; border-radius: 9999px; font-size: 0.75rem; font-weight: 600; border: 1px solid rgba(52, 211, 153, 0.4); display: inline-flex; align-items: center; gap: 4px;">
-            <span style="width: 6px; height: 6px; border-radius: 50%; background: #34d399; display: inline-block;"></span> v1.0.1
+            <span style="width: 6px; height: 6px; border-radius: 50%; background: #34d399; display: inline-block;"></span> v1.1.0
           </span>
         </div>
       </div>
@@ -1094,6 +1105,201 @@
   <button id="backToTopBtn" class="back-to-top" title="กลับขึ้นด้านบน" aria-label="กลับขึ้นด้านบน">
     <i class="fa-solid fa-arrow-up"></i>
   </button>
+
+  <!-- ==========================================================================
+       FEATURE 1: IT AI VIRTUAL ASSISTANT (Chatbot Widget)
+       ========================================================================== -->
+  <div class="chatbot-wrapper">
+    <button type="button" id="chatbotToggleBtn" class="chatbot-toggle-btn" title="พูดคุยกับผู้ช่วยไอที AI" aria-label="เปิดแชตบอตผู้ช่วยไอที">
+      <i class="fa-solid fa-robot"></i>
+      <span class="chatbot-badge-pulse" title="ผู้ช่วยพร้อมบริการ"></span>
+    </button>
+
+    <div id="chatbotWindow" class="chatbot-window" role="dialog" aria-modal="true" aria-label="กล่องข้อความผู้ช่วยไอที">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <div>
+            <div style="font-weight: 700; font-size: 0.95rem;">IT AI Assistant</div>
+            <div style="font-size: 0.75rem; color: #dcfce7; display: flex; align-items: center; gap: 5px;">
+              <span class="status-dot" style="background: #4ade80; width: 7px; height: 7px;"></span> พร้อมให้คำแนะนำ 24 ชม.
+            </div>
+          </div>
+        </div>
+        <button type="button" id="closeChatBtn" class="chat-close-btn" aria-label="ปิดแชต">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div id="chatBody" class="chat-body">
+        <!-- Initial Message -->
+        <div class="chat-msg bot">
+          <div class="msg-bubble">
+            👋 สวัสดีครับ! ผมคือ <strong>IT AI Assistant</strong> ยินดีช่วยแก้ปัญหาและตอบคำถามด้านไอทีเบื้องต้นครับ <br><br>
+            เลือกคำถามยอดฮิตด้านล่าง หรือพิมพ์คำถามที่ต้องการได้เลยครับ:
+            <div class="chat-quick-chips">
+              <button type="button" class="chat-chip" data-query="ลืมรหัสผ่าน">🔑 ลืมรหัสผ่าน</button>
+              <button type="button" class="chat-chip" data-query="วิธีต่อ Wi-Fi">🌐 วิธีต่อ Wi-Fi</button>
+              <button type="button" class="chat-chip" data-query="ขอเปิด VPN">🔒 ขอเปิดสิทธิ์ VPN</button>
+              <button type="button" class="chat-chip" data-query="เครื่องพิมพ์มีปัญหา">🖨️ เครื่องพิมพ์มีปัญหา</button>
+              <button type="button" class="chat-chip" data-query="ติดต่อช่างด่วน">📞 ติดต่อช่างด่วน</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="chat-footer">
+        <input type="text" id="chatInput" class="chat-input" placeholder="พิมพ์คำถามไอทีที่นี่ เช่น ลืมรหัสผ่าน..." autocomplete="off">
+        <button type="button" id="chatSendBtn" class="chat-send-btn" aria-label="ส่งข้อความ">
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FEATURE 2: DETAILED SYSTEMS HEALTH & LIVE PING MONITOR MODAL
+       ========================================================================== -->
+  <div id="detailedStatusModal" class="detailed-status-modal" role="dialog" aria-modal="true" aria-label="รายงานสถานะเซิร์ฟเวอร์แบบละเอียด">
+    <div class="status-modal-content">
+      <div class="status-modal-header">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <div class="logo-icon-wrap" style="width: 40px; height: 40px; font-size: 1.1rem;">
+            <i class="fa-solid fa-server"></i>
+          </div>
+          <div>
+            <h3 style="font-size: 1.15rem; margin: 0; color: var(--text-main);">Enterprise Systems Health & Ping Monitor</h3>
+            <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">ตรวจสอบสถานะแม่ข่าย ความหน่วง (Latency) และ Uptime สด</p>
+          </div>
+        </div>
+        <button type="button" id="closeStatusModal" class="search-modal-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="status-modal-body">
+        <!-- Summary Alert -->
+        <div style="background: var(--primary-50); border: 1px solid var(--border-green); padding: 12px 16px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: space-between;">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span class="status-dot pulse"></span>
+            <span style="font-size: 0.9rem; font-weight: 600; color: var(--primary-800);">ทุกระบบหลัก (6 Node Clusters) ทำงานเต็มประสิทธิภาพ 100%</span>
+          </div>
+          <span style="font-size: 0.75rem; color: var(--text-muted);"><i class="fa-solid fa-arrows-rotate fa-spin"></i> อัปเดตสดทุก 3 วินาที</span>
+        </div>
+
+        <!-- Server Grid -->
+        <div class="server-health-grid">
+          <!-- Server 1: Core ERP -->
+          <div class="server-health-card">
+            <div class="server-health-top">
+              <div>
+                <strong style="font-size: 0.95rem; color: var(--text-main);"><i class="fa-solid fa-database" style="color: #6366f1;"></i> Core ERP Database</strong>
+                <div style="font-size: 0.75rem; color: var(--text-muted);">Oracle / SAP Primary Cluster</div>
+              </div>
+              <span class="latency-badge"><i class="fa-solid fa-signal"></i> <span class="dynamic-latency" data-base="12">12 ms</span></span>
+            </div>
+            <div style="font-size: 0.75rem; display: flex; justify-content: space-between; color: var(--text-muted);">
+              <span>Uptime 7 วันย้อนหลัง</span>
+              <span style="color: var(--primary-600); font-weight: 600;">100.0%</span>
+            </div>
+            <div class="uptime-bar-grid">
+              <div class="uptime-day-bar" title="จันทร์: 100%"></div>
+              <div class="uptime-day-bar" title="อังคาร: 100%"></div>
+              <div class="uptime-day-bar" title="พุธ: 100%"></div>
+              <div class="uptime-day-bar" title="พฤหัส: 100%"></div>
+              <div class="uptime-day-bar" title="ศุกร์: 100%"></div>
+              <div class="uptime-day-bar" title="เสาร์: 100%"></div>
+              <div class="uptime-day-bar" title="วันนี้: 100%"></div>
+            </div>
+          </div>
+
+          <!-- Server 2: Microsoft 365 Exchange -->
+          <div class="server-health-card">
+            <div class="server-health-top">
+              <div>
+                <strong style="font-size: 0.95rem; color: var(--text-main);"><i class="fa-solid fa-envelope" style="color: #f97316;"></i> Mail & MS365 Relay</strong>
+                <div style="font-size: 0.75rem; color: var(--text-muted);">Exchange Hybrid Gateway</div>
+              </div>
+              <span class="latency-badge"><i class="fa-solid fa-signal"></i> <span class="dynamic-latency" data-base="18">18 ms</span></span>
+            </div>
+            <div style="font-size: 0.75rem; display: flex; justify-content: space-between; color: var(--text-muted);">
+              <span>Uptime 7 วันย้อนหลัง</span>
+              <span style="color: var(--primary-600); font-weight: 600;">99.98%</span>
+            </div>
+            <div class="uptime-bar-grid">
+              <div class="uptime-day-bar" title="จันทร์: 100%"></div>
+              <div class="uptime-day-bar" title="อังคาร: 100%"></div>
+              <div class="uptime-day-bar" title="พุธ: 100%"></div>
+              <div class="uptime-day-bar" title="พฤหัส: 100%"></div>
+              <div class="uptime-day-bar" title="ศุกร์: 100%"></div>
+              <div class="uptime-day-bar" title="เสาร์: 100%"></div>
+              <div class="uptime-day-bar" title="วันนี้: 100%"></div>
+            </div>
+          </div>
+
+          <!-- Server 3: Wi-Fi Controller -->
+          <div class="server-health-card">
+            <div class="server-health-top">
+              <div>
+                <strong style="font-size: 0.95rem; color: var(--text-main);"><i class="fa-solid fa-wifi" style="color: #06b6d4;"></i> Campus Wi-Fi 6 Controller</strong>
+                <div style="font-size: 0.75rem; color: var(--text-muted);">Cisco / Aruba Wireless Core</div>
+              </div>
+              <span class="latency-badge"><i class="fa-solid fa-signal"></i> <span class="dynamic-latency" data-base="6">6 ms</span></span>
+            </div>
+            <div style="font-size: 0.75rem; display: flex; justify-content: space-between; color: var(--text-muted);">
+              <span>Uptime 7 วันย้อนหลัง</span>
+              <span style="color: var(--primary-600); font-weight: 600;">100.0%</span>
+            </div>
+            <div class="uptime-bar-grid">
+              <div class="uptime-day-bar" title="จันทร์: 100%"></div>
+              <div class="uptime-day-bar" title="อังคาร: 100%"></div>
+              <div class="uptime-day-bar" title="พุธ: 100%"></div>
+              <div class="uptime-day-bar" title="พฤหัส: 100%"></div>
+              <div class="uptime-day-bar" title="ศุกร์: 100%"></div>
+              <div class="uptime-day-bar" title="เสาร์: 100%"></div>
+              <div class="uptime-day-bar" title="วันนี้: 100%"></div>
+            </div>
+          </div>
+
+          <!-- Server 4: SSL VPN Gateway -->
+          <div class="server-health-card">
+            <div class="server-health-top">
+              <div>
+                <strong style="font-size: 0.95rem; color: var(--text-main);"><i class="fa-solid fa-shield-halved" style="color: #10b981;"></i> Fortinet SSL VPN Gateway</strong>
+                <div style="font-size: 0.75rem; color: var(--text-muted);">Remote Access Concentrator</div>
+              </div>
+              <span class="latency-badge"><i class="fa-solid fa-signal"></i> <span class="dynamic-latency" data-base="22">22 ms</span></span>
+            </div>
+            <div style="font-size: 0.75rem; display: flex; justify-content: space-between; color: var(--text-muted);">
+              <span>Uptime 7 วันย้อนหลัง</span>
+              <span style="color: var(--primary-600); font-weight: 600;">100.0%</span>
+            </div>
+            <div class="uptime-bar-grid">
+              <div class="uptime-day-bar" title="จันทร์: 100%"></div>
+              <div class="uptime-day-bar" title="อังคาร: 100%"></div>
+              <div class="uptime-day-bar" title="พุธ: 100%"></div>
+              <div class="uptime-day-bar" title="พฤหัส: 100%"></div>
+              <div class="uptime-day-bar" title="ศุกร์: 100%"></div>
+              <div class="uptime-day-bar" title="เสาร์: 100%"></div>
+              <div class="uptime-day-bar" title="วันนี้: 100%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Maintenance & Incident Log -->
+        <div>
+          <h4 style="font-size: 0.95rem; margin-bottom: 10px; color: var(--text-main);"><i class="fa-solid fa-clock-rotate-left"></i> ประวัติการตรวจสอบและบำรุงรักษาล่าสุด</h4>
+          <div style="background: var(--bg-body); border-radius: var(--radius-md); padding: 12px 16px; border: 1px solid var(--border-subtle); font-size: 0.825rem; display: flex; justify-content: space-between; align-items: center;">
+            <div>
+              <strong>อัปเดตความปลอดภัย Firewall Patch #2026-08</strong>
+              <div style="color: var(--text-muted); font-size: 0.75rem;">ดำเนินการเสร็จสิ้นเรียบร้อย ไม่มีผลกระทบต่อผู้ใช้งาน</div>
+            </div>
+            <span class="status-pill" style="padding: 2px 8px; font-size: 0.7rem;">เสร็จสมบูรณ์</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- ==========================================================================
        MODALS: ค้นหาด่วน & แจ้งผลเปิด Ticket สำเร็จ
@@ -1129,7 +1335,7 @@
         <div id="modalTicketId" class="modal-ticket-id-badge">IT-2026-XXXX</div>
       </div>
 
-      <p style="font-size: 0.85rem; color: var(--primary-700); margin-bottom: 24px;">
+      <p style="font-size: 0.85rem; color: var(--primary-600); margin-bottom: 24px;">
         <i class="fa-solid fa-envelope"></i> รายละเอียดและความคืบหน้าจะถูกส่งไปยังอีเมลของท่าน
       </p>
 
