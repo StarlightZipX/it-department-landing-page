@@ -1,4 +1,4 @@
-# 🌐 IT Department Landing Page (เว็บไซต์แผนกเทคโนโลยีสารสนเทศ)
+# 🌐 IT Department Landing Page (เว็บไซต์แผนกเทคโนโลยีสารสนเทศ) `v1.0.1`
 
 เว็บไซต์ Landing Page สำหรับ **แผนกเทคโนโลยีสารสนเทศ (Information Technology Department)** ออกแบบและพัฒนาด้วย **HTML5 Semantic, Vanilla CSS3, และ JavaScript (ES6+)** ในโทนสีขาว-เขียวสว่าง ทันสมัย (Modern Emerald & Mint White Theme) สไตล์ Glassmorphism พร้อมระบบ Interactive ครบครัน และรองรับการแสดงผลทุกขนาดหน้าจอ (Fully Responsive Design)
 
